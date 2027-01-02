@@ -1,28 +1,28 @@
 class Ward < Formula
   desc "Quality gates for code written by coding agents"
   homepage "https://github.com/RicardoRB/ward-ai"
-  version "0.14.0"
+  version "0.14.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.0/ward-macos-aarch64.tar.gz"
-      sha256 "b89f68531e08d5ed730f43dc09665ca37af415b0b2c5a65df2cafcae2c1e03cc"
+      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.1/ward-macos-aarch64.tar.gz"
+      sha256 "1022349e366c05a57f0fcd233e57525a1ee6aae1f78c09dcc0293fad978ed1ee"
     end
     on_intel do
-      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.0/ward-macos-x86_64.tar.gz"
-      sha256 "abdf6ebf6e028646373d23ed83eb7c2125533961edb3845f9fc189d94ce354ba"
+      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.1/ward-macos-x86_64.tar.gz"
+      sha256 "1d606a894b33c9847cd4d73fc6613a7177d09423edd48f9b449bebfe3a347af4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.0/ward-linux-aarch64.tar.gz"
-      sha256 "43719ce06781d970ac33fd1907fbfad86f3689a27cad09ae7e461359f833000c"
+      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.1/ward-linux-aarch64.tar.gz"
+      sha256 "41b33c339e7149e33c009361cfaad55df8466ad6dba3dcd709b2916f4e93bdfa"
     end
     on_intel do
-      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.0/ward-linux-x86_64.tar.gz"
-      sha256 "12c54a07ac57f054b8e41de2467d78cfa4d6b482f62adcf8c6f3f407026f936a"
+      url "https://github.com/RicardoRB/ward-ai/releases/download/v0.14.1/ward-linux-x86_64.tar.gz"
+      sha256 "3cfcfefb48f5bf3f7758251343e034941c8af177aaf81e59b7ff2b3ae41b1a31"
     end
   end
 
